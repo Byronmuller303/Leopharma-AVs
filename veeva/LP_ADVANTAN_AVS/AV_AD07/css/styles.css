@@ -1,0 +1,149 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1 {
+    position: absolute;
+    width: 832px;
+    height: 337px;
+    top: 109px;
+    left: 110px;
+    background-image: url('../img/anim_1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: punzar 1.6s infinite ease-in-out;
+    transform-origin: center;
+}
+#anim2 {
+    position: absolute;
+    width: 671px;
+    height: 234px;
+    bottom: 308px;
+    left: 126px;
+    background-image: url('../img/anim_2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim3 {
+    position: absolute;
+    width: 835px;
+    height: 188px;
+    bottom: 76px;
+    left: 110px;
+    background-image: url('../img/anim_3.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.4s;
+}
+#anim4 {
+    position: absolute;
+    width: 450px;
+    height: 176px;
+    bottom: 117px;
+    left: 412px;
+    background-image: url('../img/anim_4.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 0.7s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_Advantan.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes punzar {
+    0%, 100% {
+        transform: scale(0.98);
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 11px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 91px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home {
+    height: 80px;
+}
+#vent_cli,#moa,#eficacia,#pot_seg,#men_cla,#referen{
+    margin-top: -2px;
+}

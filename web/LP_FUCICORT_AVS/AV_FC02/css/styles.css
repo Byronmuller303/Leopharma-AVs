@@ -1,0 +1,172 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#titulo{
+    position: absolute;
+    width: 206px;
+    height: 81px;
+    top: 131px;
+    left: 399px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.7s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+#mujer{
+    position: absolute;
+    width: 270px;
+    height: 361px;
+    top: 129px;
+    left: 108px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    pointer-events: none;
+}
+
+#info{
+    position: absolute;
+    width: 550px;
+    height: 277px;
+    top: 231px;
+    left: 398px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.8s;
+    pointer-events: none;
+}
+
+#banda{
+    position: absolute;
+    width: 837px;
+    height: 102px;
+    bottom: 127px;
+    left: 108px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fadeGrow 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 1s;
+}
+
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_fucicort.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 17px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 94px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home,#refere{
+    height: 38px;
+}
+#cascli{
+    height: 70px;
+    margin-top: 7px;
+}
+#afecta{
+    margin-top: 2px;
+}
+#cirvic{
+    margin-top: 2px;
+    height: 83px;
+}
+#saureu,#eficac{
+    margin-top: 1px;
+    height: 84px;
+}
+#vencli,#fucico{
+    height: 84px;
+}
+#refere{
+    margin-top: 6px;
+}

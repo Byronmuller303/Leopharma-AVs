@@ -1,0 +1,361 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+
+#anim1{
+    position: absolute;
+    width: 834px;
+    height: 134px;
+    top: 110px;
+    left: 110px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    pointer-events: none;
+}
+#anim2{
+    position: absolute;
+    width: 664px;
+    height: 75px;
+    top: 250px;
+    left: 195px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 0.5s;
+}
+#anim3{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 340px;
+    left: 124px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 0.8s;
+    pointer-events: none;
+}
+#anim4{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 365px;
+    left: 229px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 1s;
+}
+#anim5{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 455px;
+    left: 124px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 1.2s;
+    pointer-events: none;
+}
+#anim6{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 480px;
+    left: 229px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 1.4s;
+}
+#anim7{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    bottom: 93px;
+    left: 124px;
+    background-image: url('../img/anim_7.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 1.6s;
+    pointer-events: none;
+}
+#anim8{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    bottom: 125px;
+    left: 229px;
+    background-image: url('../img/anim_8.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 1.8s;
+}
+#anim9{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 340px;
+    left: 399px;
+    background-image: url('../img/anim_9.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 2s;
+    pointer-events: none;
+}
+#anim10{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 365px;
+    left: 505px;
+    background-image: url('../img/anim_10.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 2.2s;
+}
+#anim11{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 469px;
+    left: 399px;
+    background-image: url('../img/anim_11.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 2.4s;
+    pointer-events: none;
+}
+#anim12{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 494px;
+    left: 504px;
+    background-image: url('../img/anim_12.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 2.6s;
+}
+#anim13{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 340px;
+    right: 241px;
+    background-image: url('../img/anim_13.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 2.8s;
+    pointer-events: none;
+}
+#anim14{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 365px;
+    right: 96px;
+    background-image: url('../img/anim_14.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 3s;
+}
+#anim15{
+    position: absolute;
+    width: 109px;
+    height: 105px;
+    top: 469px;
+    right: 241px;
+    background-image: url('../img/anim_15.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-out forwards;
+    animation-delay: 3.2s;
+    pointer-events: none;
+}
+#anim16{
+    position: absolute;
+    width: 149px;
+    height: 48px;
+    top: 494px;
+    right: 96px;
+    background-image: url('../img/anim_16.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 3.4s;
+}
+
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes slideInRight {
+    0% {
+        transform: translateX(-25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_fucicort.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 17px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 94px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home,#refere{
+    height: 38px;
+}
+#cascli{
+    height: 70px;
+    margin-top: 7px;
+}
+#afecta{
+    margin-top: 2px;
+}
+#cirvic{
+    margin-top: 2px;
+    height: 83px;
+}
+#saureu,#eficac{
+    margin-top: 1px;
+    height: 84px;
+}
+#vencli,#fucico{
+    height: 84px;
+}
+#refere{
+    margin-top: 6px;
+}

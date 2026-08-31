@@ -1,0 +1,204 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#titulo{
+    position: absolute;
+    width: 151px;
+    height: 58px;
+    top: 111px;
+    left: 394px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.7s ease-out forwards;
+    animation-delay: 0.4s;
+}
+
+#mujer{
+    position: absolute;
+    width: 249px;
+    height: 322px;
+    top: 108px;
+    left: 121px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    pointer-events: none;
+}
+
+#info{
+    position: absolute;
+    width: 748px;
+    height: 336px;
+    top: 191px;
+    left: 135px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.7s forwards ease-in-out;
+    animation-delay: 0.7s;
+    pointer-events: none;
+}
+
+#banda{
+    position: absolute;
+    width: 781px;
+    height: 95px;
+    bottom: 154px;
+    left: 123px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    pointer-events: none;
+    animation-delay: 1s;
+}
+
+#medicamento{
+    position: absolute;
+    width: 154px;
+    height: 100px;
+    bottom: 141px;
+    left: 147px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 1.2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+#saberm{
+    position: absolute;
+    width: 136px;
+    height: 46px;
+    bottom: 185px;
+    right: 144px;
+    cursor: pointer;
+}
+#botonP{
+    position: absolute;
+    width: 110px;
+    height: 38px;
+    top: 0px;
+    right: 97px;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37px;
+    left: 5px;
+    gap: 2px;
+}
+
+.menu-item {
+    height: 60px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#pacient{
+    margin-top: 2px;
+}
+#referen{
+    height: 38px;
+    margin-top: 22px;
+}
+#tra_acn{
+    height: 78px;
+}
+#rosacea,#benefic{
+    height: 69px;
+}
+#eficaci{
+    height: 60px;
+}
+#hiperpi,#man_rec{
+    margin-top: 1px;
+    height: 102px;
+}
+#referen{
+    margin-top: 0px;
+}

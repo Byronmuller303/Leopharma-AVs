@@ -1,0 +1,164 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 874px;
+    height: 115px;
+    top: 110px;
+    left: 90px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+#anim2_gif {
+    position: absolute;
+    width: 1012px;
+    height: 568px;
+    bottom: 34px;
+    left: 24px;
+    object-fit: contain;
+    z-index: -1;
+    pointer-events: none;
+    clip-path: polygon(
+        0% 0%,
+        100% 0%,
+        100% 95%,
+        0% 95%
+    );
+}
+#gif_flechas {
+    position: absolute;
+    width: 1012px;
+    height: 568px;
+    bottom: 34px;
+    left: 24px;
+    z-index: 2;
+    background-image: url('../img/flechas.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_Fucidin-mix.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.02);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    position: absolute;
+    top: 51px;
+    left: 22px;
+}
+
+.menu-vertical div {
+    margin-top: 20px;
+    margin-left: -11px;
+    height: 95px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#home {
+    height: 32px;
+    width: 32px;
+    margin-top: -5.8px;
+    margin-left: -6px;
+}
+#circulov{
+    margin-top: 4.2px;
+    height: 80px;
+}
+#eficacia{
+    margin-top: 5px;
+    height: 85px;
+}
+#fucidinh{
+    margin-top: 5px;
+    height: 133px;
+}
+#cierre{
+    margin-top: 5px;
+    height: 75px;
+}
+#fucicort{
+    margin-top: 5px;
+    height: 88px;
+}
+#informac {
+    height: 32px;
+    width: 32px;
+    margin-left: -6px;
+    margin-top: 18px;
+}

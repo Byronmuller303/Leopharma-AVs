@@ -1,0 +1,139 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+body {
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#mainWrapper {
+    display: block;
+    position: relative;
+    width: 1112px;
+    height: 820px;
+    overflow: hidden;
+    background: #fff;
+}
+#full_bg {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1112px;
+    height: 820px;
+    background: transparent url('../bg.png') no-repeat center center;
+    background-size: 100%;
+}
+#anim1{
+    position: absolute;
+    width: 824px;
+    height: 292px;
+    top: 145px;
+    left: 136px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim2{
+    position: absolute;
+    width: 814px;
+    height: 187px;
+    bottom: 181px;
+    left: 146px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.3s;
+}
+#anim3{
+    position: absolute;
+    width: 838px;
+    height: 82px;
+    bottom: 112px;
+    left: 137px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: punzar 1.6s infinite ease-in-out;
+    transform-origin: center;
+}
+#botonP{
+    position: absolute;
+    width: 117px;
+    height: 64px;
+    top: 0;
+    right: 108px;
+    /* background-image: url(../img/boton_AV_Advantan.png); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes punzar {
+    0%, 100% {
+        transform: scale(0.98);
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+
+#btn_anim1 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    left: 263px;
+    bottom: 136px;
+}
+#btn_anim2 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    right: 248px;
+    bottom: 136px;
+}
+
+/* INICIO MENÚ */
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 29px;
+    left: 11px;
+    gap: 7px;
+}
+.menu-item {
+    height: 90px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#home,
+#referen {
+    height: 80px;
+}
+#perfiles {
+    margin-top: -4px;
+    height: 100px;
+}
+#men_cla {
+    height: 99px;
+}

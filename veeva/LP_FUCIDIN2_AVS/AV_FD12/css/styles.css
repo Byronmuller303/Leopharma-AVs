@@ -1,0 +1,59 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+#mainWrapper {
+    transform: scale(var(--scale));
+    transform-origin: top left;
+    width: 1024px;
+    height: 768px;
+    position: relative;
+    margin: 0 auto;
+}
+
+#full_bg {
+    width: 1024px;
+    height: 768px;
+    margin: 0 auto;
+    background: transparent url('../bg.png') no-repeat top left;
+    background-size: contain;
+    position: relative;
+    clear: both;
+}
+
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 38px;
+    left: 6px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 72px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#vencli{
+    margin-top: -2px;
+}
+#presen{
+    margin-top: -2px;
+    height: 79px;
+}
+#piedia,#fucidi{
+    margin-top: -2px;
+    height: 71px;
+}
+#refere{
+    height: 38px;
+    margin-top: 2px;
+}

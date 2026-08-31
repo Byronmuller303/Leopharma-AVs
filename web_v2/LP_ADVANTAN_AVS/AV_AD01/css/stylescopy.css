@@ -1,0 +1,74 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 2360px;
+    height: 1640px;
+     max-height: 1640px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 2360px;
+    height: 1640px;
+    background-size: contain;
+   
+}
+#titulo{
+    pointer-events: none;
+    position: absolute;
+    width: 1012px; /* 440 * (2360/1024) */
+    height: 370px; /* 161 * (1640/768) */
+    top: 107px; /* 50 * (1640/768) */
+    left: -5px; /* -2 * (2360/1024) */
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.5s ease-out forwards;
+}
+#tigre {
+    pointer-events: none;
+    position: absolute;
+    width: 950px; /* 412 * (2360/1024) */
+    height: 1163px; /* 545 * (1640/768) */
+    bottom: 77px; /* 36 * (1640/768) */
+    left: 597px; /* 259 * (2360/1024) */
+    background-image: url('../img/anim_2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.5s forwards ease-in-out;
+    animation-delay: 0.2s;
+}
+
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}

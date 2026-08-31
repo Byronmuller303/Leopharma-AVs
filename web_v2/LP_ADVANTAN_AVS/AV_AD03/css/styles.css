@@ -1,0 +1,268 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+body {
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#mainWrapper {
+    display: block;
+    position: relative;
+    width: 1112px;
+    height: 820px;
+    overflow: hidden;
+    background: #fff;
+}
+#full_bg {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1112px;
+    height: 820px;
+    background: transparent url('../bg.png') no-repeat center center;
+    background-size: 100%;
+}
+#anim1 {
+    position: absolute;
+    width: 777px;
+    height: 56px;
+    top: 135px;
+    left: 134px;
+    background-image: url('../img/anim_1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim2 {
+    position: absolute;
+    width: 206px;
+    height: 200px;
+    bottom: 420px;
+    left: 128px;
+    background-image: url('../img/anim_2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim3 {
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 421px;
+    left: 347px;
+    background-image: url('../img/anim_3.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim4 {
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 422px;
+    left: 566px;
+    background-image: url('../img/anim_4.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim5{
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 422px;
+    left: 786px;
+    background-image: url('../img/anim_5.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim6 {
+    position: absolute;
+    width: 176px;
+    height: 87px;
+    bottom: 335px;
+    left: 136px;
+    background-image: url('../img/anim_6.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim7{
+    position: absolute;
+    width: 181px;
+    height: 127px;
+    bottom: 295px;
+    left: 353px;
+    background-image: url('../img/anim_7.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim8{
+    position: absolute;
+    width: 179px;
+    height: 109px;
+    bottom: 313px;
+    left: 573px;
+    background-image: url('../img/anim_8.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim9{
+    position: absolute;
+    width: 191px;
+    height: 107px;
+    bottom: 319px;
+    left: 786px;
+    background-image: url('../img/anim_9.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim10 {
+    position: absolute;
+    width: 783px;
+    height: 165px;
+    bottom: 107px;
+    left: 134px;
+    background-image: url('../img/anim_10.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInUp 1s ease-out forwards;
+    animation-delay: 1.4s;
+}
+#botonP{
+    position: absolute;
+    width: 117px;
+    height: 64px;
+    top: 0;
+    right: 108px;
+    /* background-image: url(../img/boton_AV_Advantan.png); */
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes slideInUp {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+@keyframes punzar {
+    0%, 100% {
+        transform: scale(0.98);
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes slideInLeft {
+    from {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+#btn_anim1 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    left: 263px;
+    bottom: 136px;
+}
+#btn_anim2 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    right: 248px;
+    bottom: 136px;
+}
+
+/* INICIO MENÚ */
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 29px;
+    left: 11px;
+    gap: 7px;
+}
+.menu-item {
+    height: 90px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#home,
+#referen {
+    height: 80px;
+}
+#perfiles {
+    margin-top: -4px;
+    height: 100px;
+}
+#men_cla {
+    height: 99px;
+}

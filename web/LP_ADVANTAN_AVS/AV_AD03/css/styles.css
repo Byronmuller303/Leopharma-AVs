@@ -1,0 +1,262 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+   
+}
+#anim1 {
+    position: absolute;
+    width: 773px;
+    height: 56px;
+    top: 110px;
+    left: 109px;
+    background-image: url('../img/anim_1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim2 {
+    position: absolute;
+    width: 206px;
+    height: 200px;
+    bottom: 394px;
+    left: 102px;
+    background-image: url('../img/anim_2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim3 {
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 395px;
+    left: 321px;
+    background-image: url('../img/anim_3.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim4 {
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 395px;
+    left: 538px;
+    background-image: url('../img/anim_4.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim5{
+    position: absolute;
+    width: 206px;
+    height: 198px;
+    bottom: 396px;
+    left: 757px;
+    background-image: url('../img/anim_5.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim6 {
+    position: absolute;
+    width: 175px;
+    height: 87px;
+    bottom: 311px;
+    left: 112px;
+    background-image: url('../img/anim_6.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim7{
+    position: absolute;
+    width: 181px;
+    height: 127px;
+    bottom: 271px;
+    left: 327px;
+    background-image: url('../img/anim_7.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim8{
+    position: absolute;
+    width: 178px;
+    height: 109px;
+    bottom: 289px;
+    left: 547px;
+    background-image: url('../img/anim_8.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim9{
+    position: absolute;
+    width: 191px;
+    height: 107px;
+    bottom: 295px;
+    left: 758px;
+    background-image: url('../img/anim_9.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInRight 1s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim10 {
+    position: absolute;
+    width: 776px;
+    height: 165px;
+    bottom: 84px;
+    left: 110px;
+    background-image: url('../img/anim_10.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInUp 1s ease-out forwards;
+    animation-delay: 1.4s;
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_Advantan.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes slideInUp {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+@keyframes punzar {
+    0%, 100% {
+        transform: scale(0.98);
+    }
+    50% {
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes slideInLeft {
+    from {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideInRight {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+#btn_anim1 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    left: 263px;
+    bottom: 136px;
+}
+#btn_anim2 {
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    right: 248px;
+    bottom: 136px;
+}
+
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 11px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 91px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home {
+    height: 80px;
+}
+#vent_cli,#moa,#eficacia,#pot_seg,#men_cla,#referen{
+    margin-top: -2px;
+}

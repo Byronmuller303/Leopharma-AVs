@@ -1,0 +1,330 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 790px;
+    height: 114px;
+    top: 107px;
+    left: 121px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim2{
+    position: absolute;
+    width: 313px;
+    height: 51px;
+    top: 217px;
+    left: 125px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.4s;
+}
+#anim3 {
+    position: absolute;
+    width: 165px;
+    height: 178px;
+    top: 289px;
+    left: 121px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 2;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 0.7s;
+}
+#anim4{
+    position: absolute;
+    width: 78px;
+    height: 32px;
+    top: 383px;
+    left: 162px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 2;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 0.7s;
+}
+#anim5{
+    position: absolute;
+    width: 299px;
+    height: 122px;
+    top: 305px;
+    left: 225px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 1;
+    visibility: hidden;
+    animation: mascara 0.7s ease-out forwards;
+    animation-delay: 0.7s;
+}
+#anim6{
+    position: absolute;
+    width: 165px;
+    height: 178px;
+    bottom: 123px;
+    left: 121px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 2;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 1.2s;
+}
+#anim7{
+    position: absolute;
+    width: 54px;
+    height: 32px;
+    bottom: 174px;
+    left: 172px;
+    background-image: url('../img/anim_7.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 2;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 1.2s;
+}
+#anim8{
+    position: absolute;
+    width: 299px;
+    height: 122px;
+    bottom: 160px;
+    left: 224px;
+    background-image: url('../img/anim_8.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 1;
+    visibility: hidden;
+    animation: mascara 0.7s ease-out forwards;
+    animation-delay: 1.2s;
+}
+#anim9{
+    position: absolute;
+    width: 2px;
+    height: 417px;
+    bottom: 133px;
+    right: 472px;
+    background-image: url('../img/anim_9.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+}
+#anim10{
+    position: absolute;
+    width: 304px;
+    height: 65px;
+    top: 250px;
+    right: 142px;
+    background-image: url('../img/anim_10.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 1.4s;
+}
+#anim11{
+    position: absolute;
+    width: 157px;
+    height: 99px;
+    top: 328px;
+    right: 293px;
+    background-image: url('../img/anim_11.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 1.6s;
+}
+#anim12{
+    position: absolute;
+    width: 147px;
+    height: 99px;
+    top: 337px;
+    right: 141px;
+    background-image: url('../img/anim_12.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.7s ease-out forwards;
+    animation-delay: 1.8s;
+}
+#anim13{
+    position: absolute;
+    width: 319px;
+    height: 8px;
+    bottom: 320px;
+    right: 127px;
+    background-image: url('../img/anim_13.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+}
+#anim14{
+    position: absolute;
+    width: 221px;
+    height: 99px;
+    bottom: 195px;
+    right: 170px;
+    background-image: url('../img/anim_14.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    transform: scale(0.5);
+    animation: resaltarZoom 0.5s ease-out forwards;
+    transform-origin: center;
+    animation-delay: 1.9s;
+}
+#anim15{
+    position: absolute;
+    width: 223px;
+    height: 43px;
+    bottom: 163px;
+    right: 175px;
+    background-image: url('../img/anim_15.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.5s ease-out forwards;
+    animation-delay: 2s;
+}
+@keyframes resaltarZoom {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.25);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+
+#botonP{
+    position: absolute;
+    width: 110px;
+    height: 38px;
+    top: 0px;
+    right: 97px;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37px;
+    left: 5px;
+    gap: 2px;
+}
+
+.menu-item {
+    height: 60px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#pacient{
+    margin-top: 2px;
+}
+#referen{
+    height: 38px;
+    margin-top: 22px;
+}
+#tra_acn{
+    height: 78px;
+}
+#rosacea,#benefic{
+    height: 69px;
+}
+#eficaci{
+    height: 60px;
+}
+#hiperpi,#man_rec{
+    margin-top: 1px;
+    height: 102px;
+}
+#referen{
+    margin-top: 0px;
+}

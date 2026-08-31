@@ -1,0 +1,48 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 11px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 91px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home {
+    height: 80px;
+}
+#vent_cli,#moa,#eficacia,#pot_seg,#men_cla,#referen{
+    margin-top: -2px;
+}

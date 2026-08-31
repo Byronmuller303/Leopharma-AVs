@@ -1,0 +1,199 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+   
+}
+#anim2{
+    position: absolute;
+    width: 412px;
+    height: 435px;
+    top: 166px;
+    left: 91px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#nom_regina{
+    position: absolute;
+    width: 160px;
+    height: 61px;
+    top: 146px;
+    left: 111px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.3s;
+}
+
+#anim4{
+    position: absolute;
+    width: 444px;
+    height: 426px;
+    top: 165px;
+    right: 42px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.3s;
+}
+#nom_luis{
+    position: absolute;
+    width: 242px;
+    height: 61px;
+    top: 146px;
+    right: 224px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.5s;
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_Fucidin-mix.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes zoomInOut {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#btn_anim2 {
+    position: absolute;
+    height: 62px;
+    width: 62px;
+    left: 265px;
+    bottom: 138px;
+    background-image: url('../img/boton_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+    opacity: 0;
+    animation: zoomInOut 0.8s ease-in-out 1 forwards;
+    animation-delay: 0.5s;
+}
+#btn_anim4 {
+    position: absolute;
+    height: 62px;
+    width: 62px;
+    right: 249px;
+    bottom: 138px;
+    background-image: url('../img/boton_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+    opacity: 0;
+    animation: zoomInOut 0.8s ease-in-out 1 forwards;
+    animation-delay: 0.5s;
+}
+
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    position: absolute;
+    top: 51px;
+    left: 22px;
+}
+
+.menu-vertical div {
+    margin-top: 20px;
+    margin-left: -11px;
+    height: 95px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#home {
+    height: 32px;
+    width: 32px;
+    margin-top: -5.8px;
+    margin-left: -6px;
+}
+#circulov{
+    margin-top: 4.2px;
+    height: 80px;
+}
+#eficacia{
+    margin-top: 5px;
+    height: 85px;
+}
+#fucidinh{
+    margin-top: 5px;
+    height: 133px;
+}
+#cierre{
+    margin-top: 5px;
+    height: 75px;
+}
+#fucicort{
+    margin-top: 5px;
+    height: 88px;
+}
+#informac {
+    height: 32px;
+    width: 32px;
+    margin-left: -6px;
+    margin-top: 18px;
+}

@@ -1,0 +1,219 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+   
+}
+#anim1 {
+    pointer-events: none;
+    position: absolute;
+    width: 875px;
+    height: 72px;
+    top: 69px;
+    left: 75px;
+    background-image: url('../img/anim_1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.5s ease-out forwards;
+}
+#anim2 {
+    pointer-events: none;
+    position: absolute;
+    width: 798px;
+    height: 51px;
+    top: 79px;
+    left: 113px;
+    background-image: url('../img/anim_2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 0.7s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+#anim3 {
+    pointer-events: none;
+    position: absolute;
+    width: 408px;
+    height: 421px;
+    top: 209px;
+    left: 76px;
+    background-image: url('../img/anim_3.png');
+     background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim4 {
+    pointer-events: none;
+    position: absolute;
+    width: 408px;
+    height: 422px;
+    top: 209px;
+    left: 541px;
+    background-image: url('../img/anim_4.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim5 {
+    pointer-events: none;
+    position: absolute;
+    width: 360px;
+    height: 300px;
+    top: 300px;
+    left: 95px;
+    background-image: url('../img/anim_5.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim6 {
+    pointer-events: none;
+    position: absolute;
+    width: 304px;
+    height: 304px;
+    top: 299px;
+    left: 558px;
+    background-image: url('../img/anim_6.png');
+     background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim7 {
+    pointer-events: none;
+    position: absolute;
+    width: 258px;
+    height: 142px;
+    top: 504px;
+    left: 151px;
+    background-image: url('../img/anim_7.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 0.7s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+#anim8 {
+    pointer-events: none;
+    position: absolute;
+    width: 143px;
+    height: 202px;
+    top: 433px;
+    left: 782px;
+    background-image: url('../img/anim_8.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 0.7s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+#botonP {
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV-DavDax.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+#anim3, #anim5 {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+#anim4, #anim6 {
+    animation: slideInRight 0.8s ease-out forwards;
+    animation-delay: 0.4s;
+}

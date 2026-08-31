@@ -1,0 +1,293 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+
+#anim1{
+    position: absolute;
+    width: 836px;
+    height: 54px;
+    top: 110px;
+    left: 109px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    pointer-events: none;
+}
+#anim2{
+    position: absolute;
+    width: 202px;
+    height: 62px;
+    top: 189px;
+    left: 173px;
+    z-index: 1;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    animation-fill-mode: forwards;
+    opacity: 0;
+    pointer-events: none;
+    animation-delay: 0.5s;
+}
+#anim3{
+    position: absolute;
+    width: 333px;
+    height: 311px;
+    top: 199px;
+    left: 109px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.8s;
+    pointer-events: none;
+}
+#anim4{
+    position: absolute;
+    width: 122px;
+    height: 119px;
+    top: 302px;
+    left: 467px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 1s;
+    pointer-events: none;
+}
+#anim5{
+    position: absolute;
+    width: 160px;
+    height: 62px;
+    top: 189px;
+    right: 165px;
+    z-index: 1;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 1.2s;
+    pointer-events: none;
+}
+#anim6{
+    position: absolute;
+    width: 333px;
+    height: 311px;
+    top: 199px;
+    right: 78px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 1.4s;
+    pointer-events: none;
+}
+#anim7{
+    position: absolute;
+    width: 828px;
+    height: 144px;
+    bottom: 94px;
+    left: 108px;
+    background-image: url('../img/anim_7.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    pointer-events: none;
+    animation-delay: 1.6s;
+}
+#anim8{
+    position: absolute;
+    width: 60px;
+    height: 62px;
+    bottom: 116px;
+    left: 309px;
+    background-image: url('../img/anim_8.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 1.8s;
+    pointer-events: none;
+}
+#anim9{
+    position: absolute;
+    width: 172px;
+    height: 50px;
+    bottom: 122px;
+    left: 389px;
+    background-image: url('../img/anim_9.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 2s;
+    pointer-events: none;
+}
+#anim10{
+    position: absolute;
+    width: 60px;
+    height: 62px;
+    bottom: 116px;
+    right: 325px;
+    background-image: url('../img/anim_10.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fadeGrow 0.8s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    animation-delay: 2.2s;
+    pointer-events: none;
+}
+#anim11{
+    position: absolute;
+    width: 165px;
+    height: 50px;
+    bottom: 122px;
+    right: 140px;
+    background-image: url('../img/anim_11.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 2.4s;
+    pointer-events: none;
+}
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes slideInRight {
+    0% {
+        transform: translateX(-25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_fucicort.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 17px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 94px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home,#refere{
+    height: 38px;
+}
+#cascli{
+    height: 70px;
+    margin-top: 7px;
+}
+#afecta{
+    margin-top: 2px;
+}
+#cirvic{
+    margin-top: 2px;
+    height: 83px;
+}
+#saureu,#eficac{
+    margin-top: 1px;
+    height: 84px;
+}
+#vencli,#fucico{
+    height: 84px;
+}
+#refere{
+    margin-top: 6px;
+}

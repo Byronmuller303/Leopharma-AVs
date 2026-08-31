@@ -1,0 +1,66 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 17px;
+    left: 11px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 94px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home,#refere{
+    height: 38px;
+}
+#cascli{
+    height: 70px;
+    margin-top: 7px;
+}
+#afecta{
+    margin-top: 2px;
+}
+#cirvic{
+    margin-top: 2px;
+    height: 83px;
+}
+#saureu,#eficac{
+    margin-top: 1px;
+    height: 84px;
+}
+#vencli,#fucico{
+    height: 84px;
+}
+#refere{
+    margin-top: 6px;
+}

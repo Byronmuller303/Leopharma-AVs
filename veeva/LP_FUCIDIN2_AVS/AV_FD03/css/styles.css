@@ -1,0 +1,151 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 241px;
+    height: 311px;
+    top: 119px;
+    left: 125px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fadeGrow 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+}
+#anim2{
+    position: absolute;
+    width: 199px;
+    height: 82px;
+    top: 120px;
+    left: 394px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim3{
+    position: absolute;
+    width: 509px;
+    height: 211px;
+    top: 214px;
+    left: 393px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.8s;
+}
+#anim4{
+    position: absolute;
+    width: 748px;
+    height: 231px;
+    bottom: 105px;
+    left: 135px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 1.2s;
+}
+
+
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+#botonP{
+    position: absolute;
+    width: 111px;
+    height: 38px;
+    top: 0;
+    right: 97px;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 38px;
+    left: 6px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 72px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#vencli{
+    margin-top: -2px;
+}
+#presen{
+    margin-top: -2px;
+    height: 79px;
+}
+#piedia,#fucidi{
+    margin-top: -2px;
+    height: 71px;
+}
+#refere{
+    height: 38px;
+    margin-top: 2px;
+}

@@ -1,0 +1,136 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 297px;
+    height: 455px;
+    top: 77px;
+    left: 58px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim2{
+    position: absolute;
+    width: 298px;
+    height: 582px;
+    top: 76px;
+    left: 365px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim3{
+    position: absolute;
+    width: 300px;
+    height: 455px;
+    top: 76px;
+    right: 51px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+#anim4{
+    position: absolute;
+    width: 299px;
+    height: 191px;
+    bottom: 105px;
+    right: 52px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+}
+
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInTop {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInBottom {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+#anim1 {
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+#anim2 {
+    animation: slideInTop 0.8s ease-out forwards;
+    animation-delay: 0.2s;
+}
+
+#anim3 {
+    animation: slideInRight 0.8s ease-out forwards;
+    animation-delay: 0.4s;
+}
+
+#anim4 {
+    animation: slideInBottom 0.8s ease-out forwards;
+    animation-delay: 0.6s;
+}

@@ -1,0 +1,202 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 610px;
+    height: 54px;
+    top: 126px;
+    left: 207px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+}
+#anim2{
+    position: absolute;
+    width: 201px;
+    height: 51px;
+    top: 240px;
+    left: 215px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 0.4s;
+}
+#anim3 {
+    position: absolute;
+    width: 344px;
+    height: 82px;
+    top: 295px;
+    left: 143px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: zoomInOut 0.8s ease-in-out 1 forwards;
+    animation-delay: 0.6s;
+}
+#anim4{
+    position: absolute;
+    width: 178px;
+    height: 34px;
+    top: 245px;
+    right: 227px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.7s forwards ease-in-out;
+    animation-delay: 1s;
+}
+#anim5{
+    position: absolute;
+    width: 339px;
+    height: 82px;
+    top: 295px;
+    right: 147px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: zoomInOut 0.8s ease-in-out 1 forwards;
+    animation-delay: 1.2s;
+}
+#anim6{
+    position: absolute;
+    width: 790px;
+    height: 117px;
+    bottom: 208px;
+    left: 121px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 0.7s ease-out forwards;
+    animation-delay: 1.6s;
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+@keyframes zoomInOut {
+    0% {
+        opacity: 0;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.17);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes slideInUp {
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+#botonP{
+    position: absolute;
+    width: 110px;
+    height: 38px;
+    top: 0px;
+    right: 97px;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 37px;
+    left: 5px;
+    gap: 2px;
+}
+
+.menu-item {
+    height: 60px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#pacient{
+    margin-top: 2px;
+}
+#referen{
+    height: 38px;
+    margin-top: 22px;
+}
+#tra_acn{
+    height: 78px;
+}
+#rosacea,#benefic{
+    height: 69px;
+}
+#eficaci{
+    height: 60px;
+}
+#hiperpi,#man_rec{
+    margin-top: 1px;
+    height: 102px;
+}
+#referen{
+    margin-top: 0px;
+}

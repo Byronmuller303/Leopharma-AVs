@@ -1,0 +1,189 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow-x: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+}
+#anim1{
+    position: absolute;
+    width: 362px;
+    height: 389px;
+    top: 127px;
+    left: 131px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+#anim2{
+    position: absolute;
+    width: 362px;
+    height: 391px;
+    top: 126px;
+    right: 131px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.5s;
+}
+#anim3{
+    position: absolute;
+    width: 243px;
+    height: 51px;
+    bottom: 182px;
+    left: 188px;
+    background-image: url('../img/boton_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fadeGrow 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 0.8s;
+}
+#anim4{
+    position: absolute;
+    width: 243px;
+    height: 51px;
+    bottom: 182px;
+    right: 191px;
+    background-image: url('../img/boton_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fadeGrow 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 1.2s;
+}
+#anim5{
+    position: absolute;
+    width: 154px;
+    height: 51px;
+    bottom: 137px;
+    left: 232px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 1.5s;
+}
+#anim6{
+    position: absolute;
+    width: 123px;
+    height: 51px;
+    bottom: 137px;
+    right: 251px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    opacity: 0;
+    animation: fade 0.8s ease-in-out forwards;
+    transition: all 0.6s ease-in-out;
+    animation-delay: 1.8s;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+@keyframes fadeGrow {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    60% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+@keyframes slideInLeft {
+    0% {
+        transform: translateX(-25%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+#botonP{
+    position: absolute;
+    width: 111px;
+    height: 38px;
+    top: 0;
+    right: 97px;
+    cursor: pointer;
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 38px;
+    left: 6px;
+    gap: 7px;
+}
+
+.menu-item {
+    height: 72px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#home{
+    height: 38px;
+}
+#vencli{
+    margin-top: -2px;
+}
+#presen{
+    margin-top: -2px;
+    height: 79px;
+}
+#piedia,#fucidi{
+    margin-top: -2px;
+    height: 71px;
+}
+#refere{
+    height: 38px;
+    margin-top: 2px;
+}

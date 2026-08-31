@@ -1,0 +1,270 @@
+/** BYRON CSS **/
+html, body {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+#mainWrapper {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    width: 1024px;
+    height: 768px;
+     max-height: 768px;
+    overflow: hidden;
+}
+#full_bg {
+    display: block;
+    position:relative;
+    margin: 0 auto;
+    clear: both;
+    background: transparent url('../bg.png') no-repeat top left;
+    width: 1024px;
+    height: 768px;
+    background-size: contain;
+   
+}
+#anim1{
+    position: absolute;
+    width: 133px;
+    height: 51px;
+    top: 154px;
+    left: 90px;
+    background-image: url('../img/anim_1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 1;
+    animation: zoomInOut 1s ease-in-out 3;
+}
+#anim2{
+    position: absolute;
+    width: 427px;
+    height: 101.2px;
+    top: 129px;
+    left: 101px;
+    background-image: url('../img/anim_2.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fade 0.6s forwards ease-in-out;
+}
+#anim3{
+    position: absolute;
+    width: 133px;
+    height: 51px;
+    top: 154px;
+    right: 357px;
+    background-image: url('../img/anim_3.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 1;
+    animation: zoomInOut 1s ease-in-out 3;
+}
+#anim4{
+    position: absolute;
+    width: 430px;
+    height: 101.2px;
+    top: 129px;
+    right: 49px;
+    background-image: url('../img/anim_4.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    animation: fade 0.6s forwards ease-in-out;
+}
+#anim5{
+    position: absolute;
+    width: 876px;
+    height: 87px;
+    top: 244px;
+    left: 90px;
+    background-image: url('../img/anim_5.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    visibility: hidden;
+    animation: mascara 1s forwards ease-in-out;
+    animation-delay: 0.3s;
+}
+#anim6{
+    position: absolute;
+    width: 929px;
+    height: 332px;
+    bottom: 88px;
+    left: 90px;
+    background-image: url('../img/anim_6.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+}
+/* FLECHA GRIS */
+#anim7{
+    position: absolute;
+    width: 320px;
+    height: 121px;
+    bottom: 107px;
+    left: 111px;
+    background-image: url('../img/anim_7.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 2;
+    clear: both;
+    transition: transform 0.5s ease-in-out;
+}
+.zoom-activo {
+    transform: scale(2) translate(75px, -25px);;
+    transition: transform 0.5s ease-in-out;
+    z-index: 2;
+    filter: drop-shadow(8px 10px 10px rgba(0, 0, 0, 0.9));
+}
+#botones-zoom {
+    position: absolute;
+    bottom: 99px;
+    left: 111px;
+    display: flex;
+    gap: 30px;
+    z-index: 3;
+}
+
+.boton-zoom {
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #e9e9e9;
+    color: rgb(54, 54, 54);
+    border: none;
+    border-radius: 6px; 
+    cursor: pointer;
+    box-shadow: 0px 4px 4px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease;
+}
+
+.boton-zoom:hover {
+    background-color: #a2a2a2;
+}
+
+#anim8{
+    position: absolute;
+    width: 479px;
+    height: 301px;
+    bottom: 102px;
+    right: 80px;
+    background-image: url('../img/anim_8.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    z-index: 1;
+}
+#anim6 {
+    animation: fade 0.6s ease-in-out both;
+    animation-delay: 0.5s;
+    opacity: 0;
+}
+
+#anim7 {
+    animation: fade 0.6s ease-in-out both;
+    animation-delay: 0.7s;
+    opacity: 0;
+}
+
+#anim8 {
+    animation: fade 0.6s ease-in-out both;
+    animation-delay: 0.9s;
+    opacity: 0;
+}
+
+#botones-zoom {
+    animation: fade 0.6s ease-in-out both;
+    animation-delay: 0.7s;
+    opacity: 0;
+}
+#botonP{
+    position: absolute;
+    width: 140px;
+    height: 46px;
+    top: 0;
+    right: 45px;
+    background-image: url('../img/boton_AV_Fucidin-mix.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    clear: both;
+    cursor: pointer;
+}
+@keyframes fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+@keyframes mascara {
+    from {
+        visibility: visible;
+        clip-path: inset(0 100% 0 0); 
+    }
+    to {
+        clip-path: inset(0 0 0 0); 
+        visibility: visible;
+    }
+}
+@keyframes zoomInOut {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+/* INICIO MENÚ*/
+.menu-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    position: absolute;
+    top: 51px;
+    left: 22px;
+}
+
+.menu-vertical div {
+    margin-top: 20px;
+    margin-left: -11px;
+    height: 95px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#home {
+    height: 32px;
+    width: 32px;
+    margin-top: -5.8px;
+    margin-left: -6px;
+}
+#circulov{
+    margin-top: 4.2px;
+    height: 80px;
+}
+#eficacia{
+    margin-top: 5px;
+    height: 85px;
+}
+#fucidinh{
+    margin-top: 5px;
+    height: 133px;
+}
+#cierre{
+    margin-top: 5px;
+    height: 75px;
+}
+#fucicort{
+    margin-top: 5px;
+    height: 88px;
+}
+#informac {
+    height: 32px;
+    width: 32px;
+    margin-left: -6px;
+    margin-top: 18px;
+}
